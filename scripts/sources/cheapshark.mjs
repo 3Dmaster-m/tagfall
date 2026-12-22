@@ -34,12 +34,8 @@ export function normalize(rows, stores) {
 export async function fetchDeals() {
   const stores = Object.fromEntries(
     (await getJson(`${API}/stores`)).filter(s => s.isActive).map(s => [s.storeID, s.storeName]));
-  // Well-reviewed games only: the deepest raw discounts are mostly filler.
-  const base = `${API}/deals?onSale=1&pageSize=60&steamRating=75`;
-  const urls = [
-    ...[0, 1, 2].map(p => `${base}&sortBy=Reviews&pageNumber=${p}`),
-    ...[0, 1].map(p => `${base}&sortBy=DealRating&pageNumber=${p}`),
-  ];
+  // Ask each store separately so the small ones aren't crowded out. Well-reviewed games only.
+  const urls = Object.keys(stores).map(id => `${API}/deals?storeID=${id}&onSale=1&pageSize=60&steamRating=70&sortBy=Reviews`);
   const rows = [];
   for (const u of urls) {
     rows.push(...await getJson(u));

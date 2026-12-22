@@ -4,6 +4,7 @@ import { applyHistory, dedupe } from '../scripts/scan.mjs';
 import { normalize as cs } from '../scripts/sources/cheapshark.mjs';
 import { normalize as bb } from '../scripts/sources/bestbuy.mjs';
 import { makePost, parseIssue } from '../scripts/posts.mjs';
+import { parse as dn } from '../scripts/sources/dealnews.mjs';
 import { normalize as gp } from '../scripts/sources/gamerpower.mjs';
 
 test('keeps the cheapest store per game and skips weak discounts', () => {
@@ -54,4 +55,12 @@ test('Best Buy: keeps real markdowns with safe links', () => {
   const p = { sku: 1, name: 'TV', salePrice: 60, regularPrice: 100, url: 'https://api.bestbuy.com/click/x', image: 'https://pisces.bbystatic.com/x.jpg', categoryPath: [{ name: 'Best Buy' }, { name: 'TV & Home Theater' }] };
   const out = bb([p, { ...p, salePrice: 95 }, { ...p, url: null }]);
   assert.equal(out.length, 1); assert.equal(out[0].off, 40); assert.equal(out[0].category, 'TV & Home Theater');
+});
+
+test('store feed: decodes text, leaves links unchanged, drops expired and unsafe items', () => {
+  const item = (link, exp = '2099-01-01T00:00:00-05:00') => `<item><title>Men&#039;s &amp; Kids&apos; Boots</title><link>${link}</link><dealnews:retailer>Kohl&#039;s</dealnews:retailer><dealnews:expires>${exp}</dealnews:expires><dealnews:price>19.50</dealnews:price></item>`;
+  const out = dn(item('https://www.dealnews.com/a/12.html?iref=rss') + item('javascript:alert(1)') + item('https://a.b/13.html', '2020-01-01T00:00:00Z'));
+  assert.equal(out.length, 1);
+  assert.equal(out[0].title, "Men's & Kids' Boots"); assert.equal(out[0].store, "Kohl's");
+  assert.equal(out[0].url, 'https://www.dealnews.com/a/12.html?iref=rss'); assert.equal(out[0].price, 19.5);
 });

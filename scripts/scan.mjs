@@ -4,9 +4,10 @@ import { readJson, writeJson } from './lib.mjs';
 import * as cheapshark from './sources/cheapshark.mjs';
 import * as gamerpower from './sources/gamerpower.mjs';
 import * as bestbuy from './sources/bestbuy.mjs';
+import * as dealnews from './sources/dealnews.mjs';
 
 const SOURCES = [cheapshark, gamerpower];
-const TEMPORARY = [bestbuy]; // published, but never committed or kept in history
+const TEMPORARY = [bestbuy, dealnews]; // published, but never committed or kept in history
 
 /** Adds firstSeen / low / dropped to each deal, and returns the updated history. */
 export function applyHistory(deals, history, today) {
@@ -66,14 +67,14 @@ async function main() {
     }
   }));
   const live = [];
-  for (const s of TEMPORARY) {
-    if (!s.enabled()) { console.log(`${s.name}: skipped, no key yet`); continue; }
+  await Promise.all(TEMPORARY.map(async s => {
+    if (!s.enabled()) return console.log(`${s.name}: skipped, no key yet`);
     try {
       const found = await s.fetchDeals();
       live.push(...found.map(d => ({ ...d, firstSeen: today })));
       console.log(`${s.name}: ${found.length} deals`);
     } catch (e) { console.error(`FAILED ${e.message}`); }
-  }
+  }));
   await writeJson('live.json', { updated: now.toISOString(), deals: live });
   if (!fresh.length) throw new Error('Every source failed. Kept the previous data.');
 

@@ -21,7 +21,7 @@ const store = {
 const usd = n => n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
 const safe = u => (/^https:\/\//.test(u ?? '') ? u : null);
 
-let deals = [], updated = null;
+let deals = [], feed = [], updated = null;
 const savedRaw = store.get('tagfall-saved', []);
 // Saved deals are stored whole, so they stay on the page after a sale ends.
 let saved = Array.isArray(savedRaw) ? savedRaw : [];
@@ -67,7 +67,7 @@ function card(d) {
   } else pic.append(d.store);
 
   const flag = d.expired ? 'No longer in today’s scan'
-    : d.droppedFrom ? `Dropped from ${usd(d.droppedFrom)} since the last scan`
+    : d.droppedFrom ? `Dropped from ${usd(d.droppedFrom)}`
     : LOCAL.includes(d.category) ? `Seen ${new Date(d.firstSeen + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}. Scan in store to confirm.`
     : d.source !== 'posts' && d.ends ? endsText(d.ends)
     : d.price > 0 && d.lowest && d.tracked >= 7 ? `Lowest in ${d.tracked} days of tracking` : null;
@@ -106,6 +106,20 @@ const score = d => (d.source === 'posts' ? 500 : 0) + (d.droppedFrom ? 40 : 0) +
   + (d.rating ?? (d.stars ? d.stars * 19 : 50)) + Math.log10((d.ratings ?? 0) + 1) * 14;
 
 function intro(title, text) { return el('div', { class: 'intro' }, el('h1', {}, title), text ? el('p', {}, text) : null); }
+
+const tally = list => {
+  const n = new Map();
+  for (const d of list) n.set(d.store, (n.get(d.store) ?? 0) + 1);
+  return [...n].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+};
+const topStores = k => tally(feed).slice(0, k).map(([s]) => s.replace(/!.*/, '')).join(', ');
+
+function row(d) {
+  return el('li', { class: 'row' },
+    el('div', { class: 'label' }, d.price === null ? el('div', { class: 'price' }, 'SALE') : priceNode(d)),
+    el('div', {}, el('h3', {}, el('a', { href: safe(d.url), target: '_blank', rel: 'noopener' }, d.title)),
+      el('p', { class: 'meta' }, [d.store, d.category].filter(Boolean).join(', '))));
+}
 
 function browse(pool, title, text, params, route) {
   const f = {
@@ -147,14 +161,15 @@ function browse(pool, title, text, params, route) {
     clear.hidden = !p.size;
     history.replaceState(null, '', route + (p.size ? '?' + p : ''));
   }
-  main.replaceChildren(intro(title, text), form, el('div', { class: 'result' }, count, clear), grid, none, more);
+  main.replaceChildren(intro(title, text), route === '#/' && feed.length ? el('p', { class: 'banner' },
+    el('a', { href: '#/stores' }, `See ${feed.length} more deals from ${topStores(3)} and other stores`)) : '', form, el('div', { class: 'result' }, count, clear), grid, none, more);
   draw();
 }
 
 const pages = {
   '#/'(p) {
     browse(deals, 'Today’s deals and freebies',
-      deals.some(d => d.source === 'bestbuy') ? 'Best Buy markdowns, game deals, giveaways and shopper finds. Updated daily.' : 'Game deals, giveaways and shopper finds. Updated daily, with no account needed.', p, '#/');
+      deals.some(d => d.source === 'bestbuy') ? 'Best Buy markdowns, game deals, giveaways and shopper finds. Updated through the day.' : 'Game deals, giveaways and shopper finds. Updated through the day, with no account needed.', p, '#/');
   },
   '#/free'(p) {
     browse(deals.filter(d => d.price === 0), 'Free right now', 'Full games and add-ons you can claim for nothing. Some end soon.', p, '#/free');
@@ -180,18 +195,34 @@ const pages = {
       list.length ? el('ul', { class: 'grid' }, list.map(card))
         : el('div', { class: 'empty' }, 'Nothing saved yet. Use the bookmark on any deal to keep it here.', el('a', { class: 'btn', href: '#/' }, 'Browse deals')));
   },
-  '#/stores'() {
-    const n = {};
-    for (const d of deals) n[d.store] = (n[d.store] ?? 0) + 1;
-    main.replaceChildren(intro('Stores with deals today', 'Pick a store to see only its deals.'),
-      el('ul', { class: 'stores' }, Object.entries(n).sort((a, b) => b[1] - a[1]).map(([s, c]) =>
-        el('li', {}, el('a', { href: '#/?' + new URLSearchParams({ store: s }) }, s, el('span', {}, `${c} ${c === 1 ? 'deal' : 'deals'}`))))));
+  '#/stores'(p) {
+    const all = tally(feed);
+    let pick = all.some(([s]) => s === p.get('from')) ? p.get('from') : '';
+    const rows = el('ul', { class: 'rows' });
+    const draw = () => {
+      rows.replaceChildren(...feed.filter(d => !pick || d.store === pick).map(row));
+      history.replaceState(null, '', '#/stores' + (pick ? '?' + new URLSearchParams({ from: pick }) : ''));
+    };
+    const select = el('select', { onchange: e => { pick = e.target.value; draw(); } },
+      el('option', { value: '' }, `All stores (${feed.length})`),
+      all.map(([s, c]) => el('option', { value: s, selected: s === pick }, `${s} (${c})`)));
+    main.replaceChildren(...[
+      intro('Deals by store', `${new Set([...feed, ...deals].map(d => d.store).filter(s => s !== 'Other')).size} stores right now. The list changes as sales start and end.`),
+      feed.length ? el('section', { class: 'feed' },
+        el('div', { class: 'feed-top' }, el('div', {}, el('h2', {}, 'Around the stores'),
+          el('p', { class: 'meta' }, 'Headlines from ', el('a', { href: 'https://www.dealnews.com', target: '_blank', rel: 'noopener' }, 'DealNews'), '. Each link opens their page for the deal.')),
+          el('label', {}, 'Store', select)), rows) : null,
+      el('h2', {}, feed.length ? 'Games and shopper finds' : 'Stores with deals'),
+      el('ul', { class: 'stores' }, tally(deals).map(([s, c]) =>
+        el('li', {}, el('a', { href: '#/?' + new URLSearchParams({ store: s }) }, s, el('span', {}, `${c} ${c === 1 ? 'deal' : 'deals'}`))))),
+    ].filter(Boolean));
+    if (feed.length) draw();
   },
   '#/guide'() {
     const s = (h, ...ps) => [el('h2', {}, h), ...ps.map(t => el('p', {}, t))];
     main.replaceChildren(intro('How to tell a real deal'), el('div', { class: 'prose' },
       s('Judge the price, not the percentage', 'The “was” price is the store’s own list price, and some items are rarely sold at it. Compare the price you would pay with two or three other stores.'),
-      s('What our labels mean', '“Dropped since the last scan” means we saw a higher price last time we checked. “Lowest in 30 days of tracking” covers only the days we have been watching, not all time.'),
+      s('What our labels mean', '“Dropped from” shows the higher price we saw on an earlier day. “Lowest in 30 days of tracking” covers only the days we have been watching, not all time.'),
       s('Check in-store clearance', 'Shelf tags can lag behind the register. Scan the barcode in the store’s app or at a price checker before you queue, because markdowns often differ between branches.'),
       s('Before you pay', 'Add shipping and tax, read the return policy on clearance items, and check who the seller is on marketplace listings.')));
   },
@@ -218,7 +249,9 @@ const load = async f => { const r = await fetch(f, { cache: 'no-cache' }); if (!
 try {
   const [scan, posts, live] = await Promise.all([load('data/deals.json'),
     load('data/posts.json').catch(() => []), load('data/live.json').catch(() => ({ deals: [] }))]);
-  const liveDeals = Date.now() - new Date(live.updated) < 72 * 36e5 ? live.deals : [];
+  const recent = Date.now() - new Date(live.updated) < 72 * 36e5 ? live.deals.filter(d => !d.ends || new Date(d.ends) > Date.now()) : [];
+  const liveDeals = recent.filter(d => d.source !== 'dealnews');
+  feed = recent.filter(d => d.source === 'dealnews');
   $('#bestbuy-credit').hidden = !liveDeals.length;
   updated = new Date(scan.updated);
   deals = [...posts, ...liveDeals, ...scan.deals].filter(d => !d.ends || new Date(d.ends) > Date.now());

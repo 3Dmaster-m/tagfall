@@ -1,6 +1,6 @@
 # Tagfall
 
-A free deals site that updates itself every day: https://3dmaster-m.github.io/tagfall/
+A free deals site that updates itself every 3 hours: https://3dmaster-m.github.io/tagfall/
 
 GitHub Actions scans the sources, saves the results and publishes the site to GitHub Pages. No other service is needed.
 

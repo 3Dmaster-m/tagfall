@@ -15,15 +15,17 @@ export async function writeJson(name, value) {
   await rename(tmp, new URL(name, DATA));
 }
 
-export async function getJson(url, tries = 3) {
+export const getJson = async url => JSON.parse(await getText(url, 'application/json'));
+
+export async function getText(url, accept = '*/*', tries = 3) {
   for (let i = 1; ; i++) {
     try {
       const res = await fetch(url, {
-        headers: { 'User-Agent': 'tagfall-scanner/1.0', Accept: 'application/json' },
+        headers: { 'User-Agent': 'tagfall-scanner/1.0', Accept: accept },
         signal: AbortSignal.timeout(20000),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return await res.json();
+      return await res.text();
     } catch (e) {
       if (i >= tries) throw new Error(`${new URL(url).host}: ${e.message}`);
       await new Promise(r => setTimeout(r, 2000 * i));
