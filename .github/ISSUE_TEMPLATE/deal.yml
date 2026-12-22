@@ -1,0 +1,16 @@
+name: Share a deal
+description: An online deal, or a penny or clearance find in a store
+title: "Deal: "
+labels: [deal]
+body:
+  - type: markdown
+    attributes: { value: "Everything here is public, including your GitHub name. Please don't include personal details." }
+  - { type: input, id: title, attributes: { label: Item name }, validations: { required: true } }
+  - { type: input, id: store, attributes: { label: Store, placeholder: Home Depot }, validations: { required: true } }
+  - { type: input, id: price, attributes: { label: Price now, placeholder: "0.01" }, validations: { required: true } }
+  - { type: input, id: was, attributes: { label: Price before, placeholder: "24.98" } }
+  - { type: input, id: url, attributes: { label: Link, description: "For online deals. Must start with https://" } }
+  - { type: input, id: sku, attributes: { label: SKU or UPC } }
+  - { type: input, id: location, attributes: { label: Store location, description: For in-store deals, placeholder: "Austin, TX" } }
+  - { type: input, id: note, attributes: { label: Note, placeholder: Coupon code or where it was in the store } }
+  - { type: input, id: days, attributes: { label: Days to show, description: Leave blank for 7 } }

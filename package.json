@@ -1,0 +1,12 @@
+{
+  "name": "tagfall",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "scan": "node scripts/scan.mjs",
+    "post": "node scripts/post.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test"
+  }
+}

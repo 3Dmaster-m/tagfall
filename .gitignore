@@ -1,0 +1,6 @@
+site/data/live.json
+*.tmp
+.env
+.DS_Store
+node_modules/
+.claude/

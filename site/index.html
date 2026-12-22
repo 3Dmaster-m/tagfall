@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagfall: deals, freebies and penny finds</title>
+<meta name="description" content="Price drops, free games and in-store penny finds, updated every day. Free to use, no account.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>try{const t=localStorage.getItem('tagfall-theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to deals</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#/"><img src="favicon.svg" alt="" width="34" height="34">Tagfall</a>
+    <nav aria-label="Main">
+      <a href="#/">Deals</a>
+      <a href="#/free">Free</a>
+      <a href="#/penny">Penny</a>
+      <a href="#/stores">Stores</a>
+      <a href="#/saved">Saved <span id="saved-count" class="count" hidden></span></a>
+      <a href="#/guide">Guide</a>
+    </nav>
+    <button id="theme" class="icon" type="button" aria-label="Switch light or dark colors">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1"><p class="empty">Loading today’s deals…</p></main>
+<footer class="wrap">
+  <p id="updated"></p>
+  <p>Game prices from <a href="https://www.cheapshark.com" rel="noopener">CheapShark</a>. Giveaways from <a href="https://www.gamerpower.com" rel="noopener">GamerPower</a>.<span id="bestbuy-credit" hidden> Best Buy products and prices from <a href="https://www.bestbuy.com" rel="noopener">Best Buy</a>.</span> Prices can change after a scan, so check the store’s page before you buy.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="wrap">Tagfall needs JavaScript to show deals.</p></noscript>
+<script src="app.js" type="module"></script>
+</body>
+</html>

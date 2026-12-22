@@ -1,0 +1,57 @@
+name: Scan and publish
+on:
+  schedule:
+    - cron: '17 13 * * *' # every day at 13:17 UTC (8:17 am Eastern in winter)
+  workflow_dispatch:
+  push:
+    branches: [main]
+  issues:
+    types: [opened, labeled, unlabeled]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    # From issues: only the owner's own deals, or ones the owner labeled "approved".
+    if: >-
+      github.event_name != 'issues' ||
+      (github.actor == github.repository_owner && contains(github.event.issue.labels.*.name, 'deal') &&
+      (github.event.issue.user.login == github.repository_owner || contains(github.event.issue.labels.*.name, 'approved')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency: publish
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: npm test
+      - name: Add submitted deals
+        run: node scripts/issues.mjs take
+      - name: Scan stores
+        run: npm run scan
+        env:
+          BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
+      - name: Save deals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Update deals"
+          git pull --rebase
+          git push
+      - name: Close posted submissions
+        run: node scripts/issues.mjs close
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: site }
+      - id: deploy
+        uses: actions/deploy-pages@v5

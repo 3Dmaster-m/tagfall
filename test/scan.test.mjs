@@ -1,0 +1,57 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { applyHistory, dedupe } from '../scripts/scan.mjs';
+import { normalize as cs } from '../scripts/sources/cheapshark.mjs';
+import { normalize as bb } from '../scripts/sources/bestbuy.mjs';
+import { makePost, parseIssue } from '../scripts/posts.mjs';
+import { normalize as gp } from '../scripts/sources/gamerpower.mjs';
+
+test('keeps the cheapest store per game and skips weak discounts', () => {
+  const row = (o) => ({ gameID: '1', title: 'A', storeID: '1', dealID: 'x%3D', salePrice: '5.00', normalPrice: '20.00', thumb: 'https://a.b/c.jpg', ...o });
+  const out = cs([row(), row({ storeID: '2', salePrice: '4.00' }), row({ gameID: '2', salePrice: '19.00' }), row({ gameID: '3', storeID: '9' })], { 1: 'One', 2: 'Two' });
+  assert.equal(out.length, 1);
+  assert.equal(out[0].store, 'Two');
+  assert.equal(out[0].off, 80);
+});
+
+test('giveaways: parses store and worth, drops ended ones', () => {
+  const g = { id: 1, title: 'Thing (Steam) Key Giveaway', worth: '$9.99', status: 'Active', type: 'Game', platforms: 'PC, Steam', end_date: 'N/A', open_giveaway_url: 'https://a.b/c' };
+  const [d] = gp([g]);
+  assert.equal(d.title, 'Thing'); assert.equal(d.store, 'Steam'); assert.equal(d.was, 9.99);
+  assert.equal(gp([{ ...g, end_date: '2020-01-01 23:59:00' }]).length, 0);
+  assert.equal(gp([{ ...g, open_giveaway_url: 'javascript:alert(1)' }]).length, 0);
+});
+
+test('history: detects drops and lows, and is stable when run twice a day', () => {
+  const d = p => [{ id: 'a', price: p }];
+  const one = applyHistory(d(10), {}, '2026-01-01');
+  assert.equal(one.deals[0].droppedFrom, null);
+  const two = applyHistory(d(6), one.history, '2026-01-02');
+  assert.equal(two.deals[0].droppedFrom, 10);
+  assert.equal(two.deals[0].lowest, true);
+  assert.equal(applyHistory(d(6), two.history, '2026-01-02').deals[0].droppedFrom, 10);
+  const three = applyHistory(d(8), two.history, '2026-01-03');
+  assert.equal(three.deals[0].lowest, false);
+  assert.equal(three.deals[0].firstSeen, '2026-01-01');
+});
+
+test('the same free item from two sources is listed once, with its end date', () => {
+  const a = { title: 'Fun Game', store: 'Steam', price: 0 }, b = { ...a, title: 'Fun game', ends: '2030-01-01' };
+  assert.deepEqual(dedupe([a, b]), [b]);
+  assert.equal(dedupe([a, { ...a, price: 5 }, { ...a, store: 'GOG' }]).length, 3);
+});
+
+test('deal form: reads answers, sorts penny finds, rejects bad input', () => {
+  const body = '### Item name\n\nDrill <b>bit</b>\n\n### Store\n\nHome Depot\n\n### Price now\n\n$0.01\n\n### Price before\n\n24.98\n\n### Link\n\n_No response_\n\n### SKU or UPC\n\n1001\n\n### Store location\n\nAustin, TX\n\n### Days to show\n\n_No response_';
+  const f = parseIssue(body), p = makePost(f, 'issue-1');
+  assert.equal(p.category, 'Penny deals'); assert.equal(p.price, 0.01); assert.equal(p.url, null); assert.equal(p.sku, '1001');
+  assert.equal(makePost({ ...f, price: '9' }, 'x').category, 'In-store clearance');
+  for (const bad of [{ price: 'cheap' }, { price: '-5' }, { url: 'javascript:alert(1)' }, { location: '' }, { days: '900' }, { title: ' ' }])
+    assert.throws(() => makePost({ ...f, ...bad }, 'x'), undefined, JSON.stringify(bad));
+});
+
+test('Best Buy: keeps real markdowns with safe links', () => {
+  const p = { sku: 1, name: 'TV', salePrice: 60, regularPrice: 100, url: 'https://api.bestbuy.com/click/x', image: 'https://pisces.bbystatic.com/x.jpg', categoryPath: [{ name: 'Best Buy' }, { name: 'TV & Home Theater' }] };
+  const out = bb([p, { ...p, salePrice: 95 }, { ...p, url: null }]);
+  assert.equal(out.length, 1); assert.equal(out[0].off, 40); assert.equal(out[0].category, 'TV & Home Theater');
+});
