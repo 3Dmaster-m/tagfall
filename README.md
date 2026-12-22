@@ -12,6 +12,10 @@ GitHub Actions scans the sources, saves the results and publishes the site to Gi
 - Anyone else's wait until the owner adds the `approved` label.
 - Deals at $0.05 or less appear under Penny.
 
+## Penny watch
+
+Every scan rates reported clearance items again. When one newly reaches a High penny chance, a `penny-alert` issue is assigned to the owner, and GitHub sends a notification. Stores don't publish penny prices, so it can only watch items someone has reported.
+
 ## Turn on Best Buy
 
 1. Get a free key at https://developer.bestbuy.com

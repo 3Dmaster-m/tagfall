@@ -6,6 +6,7 @@ import { normalize as bb } from '../scripts/sources/bestbuy.mjs';
 import { makePost, parseIssue } from '../scripts/posts.mjs';
 import { parse as dn } from '../scripts/sources/dealnews.mjs';
 import { pennyChance, pennyReports } from '../site/penny.js';
+import { review } from '../scripts/penny-watch.mjs';
 import { normalize as gp } from '../scripts/sources/gamerpower.mjs';
 
 test('keeps the cheapest store per game and skips weak discounts', () => {
@@ -84,4 +85,16 @@ test('deal form: checks the tag date and keeps clearance up longer', () => {
   assert.equal(makePost(f, 'x', now).ends.slice(0, 10), '2026-04-02');
   assert.throws(() => makePost({ ...f, tagged: 'last week' }, 'x', now));
   assert.throws(() => makePost({ ...f, tagged: '2027-01-01' }, 'x', now));
+});
+
+test('penny watch: alerts once when an item reaches High', () => {
+  const now = Date.parse('2026-12-20');
+  const a = { id: 'a', category: 'In-store clearance', store: 'Home Depot', sku: '1', price: 5, was: 20, tagged: '2026-12-01', location: 'A', ends: '2027-01-30' };
+  const one = review([a], {}, now);
+  assert.equal(one.alerts.length, 0);
+  const penny = { ...a, id: 'b', category: 'Penny deals', price: 0.01, location: 'B' };
+  const two = review([a, penny], one.levels, now);
+  assert.deepEqual(two.alerts.map(x => x.id), ['a']);
+  assert.equal(review([a, penny], two.levels, now).alerts.length, 0);
+  assert.equal(review([{ ...a, ends: '2026-01-01' }, penny], {}, now).alerts.length, 0);
 });

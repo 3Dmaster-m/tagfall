@@ -1,7 +1,9 @@
 name: Scan and publish
 on:
   schedule:
-    - cron: '17 * * * *' # every hour
+    # GitHub often starts these late or skips some, so try four times an hour.
+    # The check job skips a try if the site was updated in the last 50 minutes.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -13,12 +15,31 @@ permissions:
   pages: write
   id-token: write
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    outputs:
+      due: ${{ steps.age.outputs.due }}
+    steps:
+      - id: age
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          due=true
+          if [ "$EVENT" = schedule ]; then
+            at=$(curl -sf -m 20 "https://3dmaster-m.github.io/tagfall/data/live.json?t=$(date +%s)" | jq -r .updated || true)
+            then=$(date -d "$at" +%s 2>/dev/null || echo 0)
+            [ -n "$at" ] && [ $(( $(date +%s) - then )) -lt 3000 ] && due=false
+          fi
+          echo "due=$due" >> "$GITHUB_OUTPUT"; echo "Scan due: $due"
   publish:
+    needs: check
     # From issues: only the owner's own deals, or ones the owner labeled "approved".
     if: >-
-      github.event_name != 'issues' ||
+      needs.check.outputs.due == 'true' && (github.event_name != 'issues' ||
       (github.actor == github.repository_owner && contains(github.event.issue.labels.*.name, 'deal') &&
-      (github.event.issue.user.login == github.repository_owner || contains(github.event.issue.labels.*.name, 'approved')))
+      (github.event.issue.user.login == github.repository_owner || contains(github.event.issue.labels.*.name, 'approved'))))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency: publish
@@ -41,6 +62,8 @@ jobs:
         env:
           SITE_URL: https://3dmaster-m.github.io/tagfall/
           BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
+      - name: Penny watch
+        run: node scripts/penny-watch.mjs
       - name: Save deals
         run: |
           git config user.name "github-actions[bot]"

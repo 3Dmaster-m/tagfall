@@ -6,6 +6,7 @@ const PAGE = 48;
 const SUBMIT = 'https://github.com/3Dmaster-m/tagfall/issues/new?template=deal.yml';
 const BIG = ['Amazon', 'Walmart', 'Target', 'Best Buy', 'Home Depot', 'Lowe\'s', 'Costco', 'Sam\'s Club', 'Macy\'s', 'Kohl\'s', 'eBay', 'Walgreens'];
 const GAMES = ['cheapshark', 'gamerpower'];
+const CLEARANCE = /\b(clearance|liquidation|closeout|last chance|final sale|overstock)\b/i;
 const LOCAL = ['Penny deals', 'In-store clearance'];
 
 const el = (tag, props = {}, ...kids) => {
@@ -246,7 +247,10 @@ const pages = {
     const text = 'In-store finds reported by shoppers. Prices vary by store, so scan the item before you count on it.';
     if (list.length) browse(list, 'Penny and in-store deals', text, p, '#/penny');
     else main.replaceChildren(intro('Penny and in-store deals', text));
-    main.append(checker(), el('div', { class: 'prose' },
+    const watch = mix(feed.filter(d => CLEARANCE.test(d.title)));
+    main.append(checker(), watch.length ? el('section', { class: 'feed' }, el('h2', {}, 'Clearance sales online now'),
+      el('p', { class: 'meta' }, 'Checked every hour. Headlines from ', el('a', { href: 'https://www.dealnews.com', target: '_blank', rel: 'noopener' }, 'DealNews'), '.'),
+      el('ul', { class: 'rows' }, watch.slice(0, 30).map(row))) : '', el('div', { class: 'prose' },
       list.length ? null : el('p', {}, 'No finds are posted right now. If you spot one at Home Depot, Lowe’s, Walmart or anywhere else, share it here.'),
       el('p', {}, el('a', { class: 'btn', href: SUBMIT, target: '_blank', rel: 'noopener' }, 'Share a find')),
       el('p', { class: 'meta' }, 'Sharing needs a free GitHub account. Your GitHub name and what you write are public, and each find is reviewed before it’s posted.'),
