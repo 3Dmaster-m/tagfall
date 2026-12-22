@@ -1,6 +1,6 @@
 // Daily scan: ask every source, compare with earlier prices, write the site's data.
 import { pathToFileURL } from 'node:url';
-import { readJson, writeJson } from './lib.mjs';
+import { readJson, writeJson, getJson } from './lib.mjs';
 import * as cheapshark from './sources/cheapshark.mjs';
 import * as gamerpower from './sources/gamerpower.mjs';
 import * as bestbuy from './sources/bestbuy.mjs';
@@ -66,16 +66,23 @@ async function main() {
       sources[s.name] = { ...old.sources[s.name], ok: false };
     }
   }));
-  const live = [];
+  const live = [], got = {};
+  // If one of these fails, reuse what the live site has, for up to a day.
+  let before = { deals: [], got: {} };
+  if (process.env.SITE_URL) try { before = await getJson(`${process.env.SITE_URL}data/live.json?t=${now.getTime()}`); } catch {}
   await Promise.all(TEMPORARY.map(async s => {
     if (!s.enabled()) return console.log(`${s.name}: skipped, no key yet`);
     try {
       const found = await s.fetchDeals();
       live.push(...found.map(d => ({ ...d, firstSeen: today })));
+      got[s.name] = now.toISOString();
       console.log(`${s.name}: ${found.length} deals`);
-    } catch (e) { console.error(`FAILED ${e.message}`); }
+    } catch (e) { console.error(`FAILED ${e.message}`);
+      const since = before.got?.[s.name];
+      if (now - Date.parse(since) < 864e5) { live.push(...before.deals.filter(d => d.source === s.name)); got[s.name] = since; }
+    }
   }));
-  await writeJson('live.json', { updated: now.toISOString(), deals: live });
+  await writeJson('live.json', { updated: now.toISOString(), got, deals: live });
   if (!fresh.length) throw new Error('Every source failed. Kept the previous data.');
 
   const { deals, history: next } = applyHistory(fresh, history, today);

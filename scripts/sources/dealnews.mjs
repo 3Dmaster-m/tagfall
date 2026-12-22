@@ -5,7 +5,11 @@ import { getText, httpsUrl, money } from '../lib.mjs';
 
 export const name = 'dealnews';
 export const enabled = () => true;
-const FEEDS = ['?rss=1&sort=time', '?rss=1&sort=hotness', 'f1682/Staff-Pick/?rss=1'];
+const STORES = ['s313/Amazon', 's321/Walmart', 's318/Target', 's560/Best-Buy', 's958/Home-Depot', 's1308/Lowes',
+  's897/Costco', 's857/Sams-Club', 's288/Macys', 's1009/Kohls', 's50/eBay', 's504/Newegg', 's274/Staples',
+  's1909/Harbor-Freight-Tools', 's289/Walgreens', 's1186/Nike', 's870/adidas', 's38875/Wayfair', 's549/REI',
+  's1692/Woot-An-Amazon-Company', 's415/Apple', 's6058/Samsung', 's604/Dell-Technologies', 's786/HP', 's1662/Lenovo'];
+const FEEDS = ['?rss=1&sort=time', '?rss=1&sort=hotness', 'f1682/Staff-Pick/?rss=1', ...STORES.map(s => `${s}/?rss=1`)];
 
 const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 export const decode = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
@@ -29,7 +33,9 @@ export function parse(xml, now = Date.now()) {
 export async function fetchDeals() {
   const byId = new Map();
   for (const f of FEEDS) {
-    for (const d of parse(await getText(`https://www.dealnews.com/${f}`))) if (!byId.has(d.id)) byId.set(d.id, d);
+    try {
+      for (const d of parse(await getText(`https://www.dealnews.com/${f}`, '*/*', 2))) if (!byId.has(d.id)) byId.set(d.id, d);
+    } catch (e) { console.error(`FAILED ${f}: ${e.message}`); }
     await new Promise(r => setTimeout(r, 2000)); // their robots.txt asks for 2 seconds between requests
   }
   if (!byId.size) throw new Error('dealnews: returned no deals');

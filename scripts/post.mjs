@@ -5,7 +5,7 @@ import { parseArgs } from 'node:util';
 import { readJson, writeJson } from './lib.mjs';
 import { makePost, current } from './posts.mjs';
 
-const keys = ['title', 'store', 'price', 'was', 'url', 'sku', 'location', 'note', 'days'];
+const keys = ['title', 'store', 'price', 'was', 'url', 'sku', 'location', 'tagged', 'note', 'days'];
 const { values } = parseArgs({ options: Object.fromEntries(keys.map(k => [k, { type: 'string' }])) });
 try {
   const post = makePost(values, `post-${Date.now()}`);

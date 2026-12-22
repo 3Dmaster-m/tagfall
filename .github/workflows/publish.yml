@@ -1,7 +1,7 @@
 name: Scan and publish
 on:
   schedule:
-    - cron: '17 */3 * * *' # every 3 hours
+    - cron: '17 * * * *' # every hour
   workflow_dispatch:
   push:
     branches: [main]
@@ -39,6 +39,7 @@ jobs:
       - name: Scan stores
         run: npm run scan
         env:
+          SITE_URL: https://3dmaster-m.github.io/tagfall/
           BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
       - name: Save deals
         run: |

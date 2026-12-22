@@ -5,6 +5,7 @@ import { normalize as cs } from '../scripts/sources/cheapshark.mjs';
 import { normalize as bb } from '../scripts/sources/bestbuy.mjs';
 import { makePost, parseIssue } from '../scripts/posts.mjs';
 import { parse as dn } from '../scripts/sources/dealnews.mjs';
+import { pennyChance, pennyReports } from '../site/penny.js';
 import { normalize as gp } from '../scripts/sources/gamerpower.mjs';
 
 test('keeps the cheapest store per game and skips weak discounts', () => {
@@ -63,4 +64,24 @@ test('store feed: decodes text, leaves links unchanged, drops expired and unsafe
   assert.equal(out.length, 1);
   assert.equal(out[0].title, "Men's & Kids' Boots"); assert.equal(out[0].store, "Kohl's");
   assert.equal(out[0].url, 'https://www.dealnews.com/a/12.html?iref=rss'); assert.equal(out[0].price, 19.5);
+});
+
+test('penny chance rises with age, markdown and matching reports', () => {
+  const now = Date.parse('2026-12-20'), c = (o, n) => pennyChance({ price: 5, was: 20, ...o }, n, now)?.level;
+  assert.equal(c({ price: 18, tagged: '2026-12-15' }), 'Low');
+  assert.equal(c({ price: 9, tagged: '2026-11-25' }), 'Medium');
+  assert.equal(c({ tagged: '2026-09-01' }), 'High');
+  assert.equal(c({ price: 9 }, 1), 'High');
+  assert.equal(pennyChance({ price: null, was: null, tagged: null }), null);
+  const p = (id, o) => ({ id, store: 'Home Depot', sku: '1001-234', price: 0.01, location: 'A', ...o });
+  const item = p('x', { price: 6 });
+  assert.equal(pennyReports(item, [item, p('a'), p('b', { sku: '1001 234', location: 'B' }), p('c', { store: 'Target' }), p('d', { price: 3 })]), 2);
+});
+
+test('deal form: checks the tag date and keeps clearance up longer', () => {
+  const f = { title: 'Fan', store: 'Home Depot', price: '6', was: '24', location: 'Austin, TX', tagged: '2026-01-02' };
+  const now = new Date('2026-02-01');
+  assert.equal(makePost(f, 'x', now).ends.slice(0, 10), '2026-04-02');
+  assert.throws(() => makePost({ ...f, tagged: 'last week' }, 'x', now));
+  assert.throws(() => makePost({ ...f, tagged: '2027-01-01' }, 'x', now));
 });

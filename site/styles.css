@@ -107,3 +107,17 @@ footer{margin-top:44px;padding-block:24px 36px;border-top:1px solid var(--line);
 .row h3 a{text-decoration:none}
 .row h3 a::after{content:"";position:absolute;inset:0}
 @media (max-width:480px){.row{grid-template-columns:92px 1fr}.row .price{font-size:1.25rem}}
+.filters.two{grid-template-columns:2fr 1fr}
+.filters.three{grid-template-columns:repeat(3,1fr);max-width:640px;margin:12px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.chips button{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--card);font-weight:600;cursor:pointer}
+.chips button:hover{border-color:var(--soft)}
+.chips button[aria-pressed=true]{background:var(--label);color:var(--on-label);border-color:var(--label)}
+.feed h2{margin-bottom:12px}
+.credit{margin-top:18px}
+.checker{margin:32px 0;padding:20px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.checker input{background:var(--bg)}
+.chance{font-size:.9rem}
+@media (max-width:860px){.filters.three label:first-child{grid-column:auto}}
+@media (max-width:560px){.filters.two,.filters.three{grid-template-columns:1fr}
+  .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:3px 16px 8px}.chips button{flex:none}}

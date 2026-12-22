@@ -12,5 +12,6 @@ body:
   - { type: input, id: url, attributes: { label: Link, description: "For online deals. Must start with https://" } }
   - { type: input, id: sku, attributes: { label: SKU or UPC } }
   - { type: input, id: location, attributes: { label: Store location, description: For in-store deals, placeholder: "Austin, TX" } }
+  - { type: input, id: tagged, attributes: { label: Clearance tag date, description: "The date printed on the clearance tag, if there is one", placeholder: "2026-11-30" } }
   - { type: input, id: note, attributes: { label: Note, placeholder: Coupon code or where it was in the store } }
-  - { type: input, id: days, attributes: { label: Days to show, description: Leave blank for 7 } }
+  - { type: input, id: days, attributes: { label: Days to show, description: Leave blank to let the site choose } }
