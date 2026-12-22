@@ -1,18 +1,56 @@
 {
- "updated": "2026-12-22T03:36:08.389Z",
+ "updated": "2026-12-22T03:37:33.815Z",
  "sources": {
   "gamerpower": {
    "ok": true,
-   "count": 107,
-   "updated": "2026-12-22T03:36:08.389Z"
+   "count": 109,
+   "updated": "2026-12-22T03:37:33.815Z"
   },
   "cheapshark": {
    "ok": true,
    "count": 128,
-   "updated": "2026-12-22T03:36:08.389Z"
+   "updated": "2026-12-22T03:37:33.815Z"
   }
  },
  "deals": [
+  {
+   "id": "gp-3905",
+   "source": "gamerpower",
+   "title": "Teach My Little Sister How To Drive Playtest",
+   "store": "Steam",
+   "category": "Free add-ons",
+   "price": 0,
+   "was": null,
+   "off": 100,
+   "url": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b29ec75bb76f.jpg",
+   "thumb": "https://www.gamerpower.com/offers/1/6b29ec75bb76f.jpg",
+   "note": "PC, Steam",
+   "ends": "2026-12-31T23:59:00.000Z",
+   "firstSeen": "2026-12-22",
+   "tracked": 0,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
+   "id": "gp-3904",
+   "source": "gamerpower",
+   "title": "Let My Family In Playtest",
+   "store": "Steam",
+   "category": "Free add-ons",
+   "price": 0,
+   "was": null,
+   "off": 100,
+   "url": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b29eabd38e96.jpg",
+   "thumb": "https://www.gamerpower.com/offers/1/6b29eabd38e96.jpg",
+   "note": "PC, Steam",
+   "ends": null,
+   "firstSeen": "2026-12-22",
+   "tracked": 0,
+   "lowest": true,
+   "droppedFrom": null
+  },
   {
    "id": "gp-3903",
    "source": "gamerpower",
