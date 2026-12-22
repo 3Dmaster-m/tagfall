@@ -2,6 +2,7 @@
 import { pathToFileURL } from 'node:url';
 import { readJson, writeJson, getJson } from './lib.mjs';
 import * as cheapshark from './sources/cheapshark.mjs';
+import { goDirect } from './sources/steam.mjs';
 import * as gamerpower from './sources/gamerpower.mjs';
 import * as bestbuy from './sources/bestbuy.mjs';
 import * as dealnews from './sources/dealnews.mjs';
@@ -85,7 +86,7 @@ async function main() {
   await writeJson('live.json', { updated: now.toISOString(), got, deals: live });
   if (!fresh.length) throw new Error('Every source failed. Kept the previous data.');
 
-  const { deals, history: next } = applyHistory(fresh, history, today);
+  const { deals, history: next } = applyHistory(await goDirect(fresh), history, today);
   // A source that failed today keeps yesterday's deals, for up to 2 days.
   const kept = old.deals.filter(d => !sources[d.source]?.ok &&
     now - Date.parse(old.sources[d.source]?.updated ?? 0) < 2 * 864e5);

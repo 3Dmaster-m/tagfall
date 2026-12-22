@@ -11,9 +11,9 @@ const STORES = ['s313/Amazon', 's321/Walmart', 's318/Target', 's560/Best-Buy', '
   's1692/Woot-An-Amazon-Company', 's415/Apple', 's6058/Samsung', 's604/Dell-Technologies', 's786/HP', 's1662/Lenovo',
   's320/JCPenney', 's508/Nordstrom', 's41081/Nordstrom-Rack', 's2278/Belk', 's363/Overstock-com', 's2002/Bed-Bath-Beyond',
   's1216/Pottery-Barn', 's40155/Joss-Main', 's40109/All-Modern', 's424/Office-Depot-and-Office-Max', 's620/Micro-Center',
-  's503/Game-Stop', 's1688/Buy-Dig', 's562/Northern-Tool', 's927/Hobby-Lobby', 's1693/Bath-Body-Works', 's532/Vitacost',
-  's2181/QVC', 's399/HSN', 's510/Sears', 's659/Foot-Locker', 's682/Finish-Line', 's2658/Under-Armour', 's38814/Columbia',
-  's5796/Crocs', 's1491/Levis', 's279/J-Crew', 's5230/Carters', 's600/Gymboree', 's361/Disney-Store', 's42512/lululemon',
+  's503/Game-Stop', 's562/Northern-Tool', 's927/Hobby-Lobby', 's1693/Bath-Body-Works', 
+  's2181/QVC', 's399/HSN', 's659/Foot-Locker', 's682/Finish-Line', 's2658/Under-Armour', 's38814/Columbia',
+  's5796/Crocs', 's1491/Levis', 's279/J-Crew', 's5230/Carters', 's361/Disney-Store', 's42512/lululemon',
   's40852/Fanatics', 's3071/Guitar-Center', 's44411/Ali-Express'];
 const FEEDS = ['?rss=1&sort=time', '?rss=1&sort=hotness', 'f1682/Staff-Pick/?rss=1', ...STORES.map(s => `${s}/?rss=1`)]
   .slice(0, Number(process.env.FEED_LIMIT) || undefined); // FEED_LIMIT keeps local test runs short

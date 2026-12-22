@@ -96,6 +96,7 @@ function card(d) {
       el('p', { class: 'meta' }, d.store + (d.location ? `, ${d.location}` : '') + (d.rating ? `, ${d.rating}% positive reviews` : d.stars ? `, rated ${d.stars} out of 5` : '')),
       d.sku ? el('p', { class: 'meta' }, `SKU ${d.sku}`) : null,
       d.source === 'posts' && d.note ? el('p', { class: 'meta' }, d.note) : null,
+      d.source === 'cheapshark' && !d.direct ? el('p', { class: 'meta' }, 'Opens through CheapShark') : null,
       flag ? el('p', { class: 'flag' }, flag) : null,
       chance ? el('p', { class: 'chance' }, el('b', {}, `${chance.level} penny chance`), `: ${chance.reasons.join(', ')}`) : null),
     el('div', { class: 'label' }, priceNode(d),
@@ -109,7 +110,7 @@ const SORTS = {
   save: ['Most money saved', (a, b) => ((b.was ?? 0) - b.price) - ((a.was ?? 0) - a.price)],
   new: ['Newest', (a, b) => b.firstSeen.localeCompare(a.firstSeen)],
 };
-const score = d => (d.source === 'posts' ? 500 : 0) + (d.droppedFrom ? 40 : 0) + d.off
+const score = d => (d.source === 'posts' ? 500 : 0) + (d.source === 'cheapshark' && !d.direct ? 0 : 300) + (d.droppedFrom ? 40 : 0) + d.off
   + (d.rating ?? (d.stars ? d.stars * 19 : 50)) + Math.log10((d.ratings ?? 0) + 1) * 14;
 
 function intro(title, text) { return el('div', { class: 'intro' }, el('h1', {}, title), text ? el('p', {}, text) : null); }

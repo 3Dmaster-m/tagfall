@@ -22,6 +22,7 @@ export function normalize(rows, stores) {
         ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${d.steamAppID}/header.jpg`
         : httpsUrl(d.thumb),
       thumb: httpsUrl(d.thumb),
+      appId: /^\d+$/.test(d.steamAppID ?? '') ? d.steamAppID : null,
       rating: Number(d.steamRatingPercent) || null,
       ratings: Number(d.steamRatingCount) || 0,
     };

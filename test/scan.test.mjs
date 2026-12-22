@@ -7,6 +7,7 @@ import { makePost, parseIssue } from '../scripts/posts.mjs';
 import { parse as dn } from '../scripts/sources/dealnews.mjs';
 import { pennyChance, pennyReports } from '../site/penny.js';
 import { review } from '../scripts/penny-watch.mjs';
+import { useSteam } from '../scripts/sources/steam.mjs';
 import { normalize as gp } from '../scripts/sources/gamerpower.mjs';
 
 test('keeps the cheapest store per game and skips weak discounts', () => {
@@ -97,4 +98,12 @@ test('penny watch: alerts once when an item reaches High', () => {
   assert.deepEqual(two.alerts.map(x => x.id), ['a']);
   assert.equal(review([a, penny], two.levels, now).alerts.length, 0);
   assert.equal(review([{ ...a, ends: '2026-01-01' }, penny], {}, now).alerts.length, 0);
+});
+
+test('Steam: links direct only when Steam is as cheap or cheaper', () => {
+  const d = { id: 'cs-1', appId: '620', store: 'Other shop', price: 2, was: 10, url: 'https://www.cheapshark.com/redirect?dealID=x' };
+  const at = (final, currency = 'USD') => ({ 620: { success: true, data: { price_overview: { currency, initial: 999, final, discount_percent: 80 } } } });
+  const [x] = useSteam([d], at(199));
+  assert.equal(x.url, 'https://store.steampowered.com/app/620/'); assert.equal(x.store, 'Steam'); assert.equal(x.price, 1.99);
+  for (const p of [at(300), at(199, 'EUR'), {}, { 620: { success: true, data: [] } }]) assert.equal(useSteam([d], p)[0].url, d.url);
 });
