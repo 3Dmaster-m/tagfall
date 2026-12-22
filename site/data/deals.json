@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-22T04:32:00.822Z",
+ "updated": "2026-12-22T04:49:14.288Z",
  "sources": {
   "gamerpower": {
    "ok": true,
    "count": 109,
-   "updated": "2026-12-22T04:32:00.822Z"
+   "updated": "2026-12-22T04:49:14.288Z"
   },
   "cheapshark": {
    "ok": true,
    "count": 278,
-   "updated": "2026-12-22T04:32:00.822Z"
+   "updated": "2026-12-22T04:49:14.288Z"
   }
  },
  "deals": [
@@ -5239,25 +5239,6 @@
    "droppedFrom": null
   },
   {
-   "id": "cs-101751",
-   "source": "cheapshark",
-   "title": "Flashback",
-   "store": "Uplay",
-   "category": "PC games",
-   "price": 2.5,
-   "was": 9.99,
-   "off": 74,
-   "url": "https://www.cheapshark.com/redirect?dealID=kSxY9yaIdeFovqjMc8mkm6V32mcdoYw3NEc0hbcgdnw%3D",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/245730/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2252960/capsule_231x87.jpg?t=1771997806",
-   "rating": 79,
-   "ratings": 505,
-   "firstSeen": "2026-12-22",
-   "tracked": 0,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
    "id": "cs-153195",
    "source": "cheapshark",
    "title": "Tom Clancy's Ghost Recon Wildlands",
@@ -5594,6 +5575,25 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289650/capsule_231x87.jpg?t=1786632648",
    "rating": 75,
    "ratings": 26694,
+   "firstSeen": "2026-12-22",
+   "tracked": 0,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
+   "id": "cs-310109",
+   "source": "cheapshark",
+   "title": "Tom Clancys Splinter Cell Pandora Tomorrow",
+   "store": "Uplay",
+   "category": "PC games",
+   "price": 2.5,
+   "was": 9.99,
+   "off": 74,
+   "url": "https://www.cheapshark.com/redirect?dealID=TFw9mEtp9fYCZhaTtXq%2BWO%2FK25f0YF4Id2Of30g3Bd8%3D",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3929740/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3929740/97d34cff0fd95c6cd325b1e0b8cfa54a0262c23a/capsule_231x87.jpg?t=1764699227",
+   "rating": 75,
+   "ratings": 680,
    "firstSeen": "2026-12-22",
    "tracked": 0,
    "lowest": true,
