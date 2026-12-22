@@ -110,7 +110,7 @@ const SORTS = {
   save: ['Most money saved', (a, b) => ((b.was ?? 0) - b.price) - ((a.was ?? 0) - a.price)],
   new: ['Newest', (a, b) => b.firstSeen.localeCompare(a.firstSeen)],
 };
-const score = d => (d.source === 'posts' ? 500 : 0) + (d.source === 'cheapshark' && !d.direct ? 0 : 300) + (d.droppedFrom ? 40 : 0) + d.off
+const score = d => (d.source === 'posts' ? 500 : 0) + (d.direct ? 300 : 0) + (d.droppedFrom ? 40 : 0) + d.off
   + (d.rating ?? (d.stars ? d.stars * 19 : 50)) + Math.log10((d.ratings ?? 0) + 1) * 14;
 
 function intro(title, text) { return el('div', { class: 'intro' }, el('h1', {}, title), text ? el('p', {}, text) : null); }
