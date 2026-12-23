@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-23T19:22:28.827Z",
+ "updated": "2026-12-23T23:47:39.763Z",
  "sources": {
   "gamerpower": {
    "ok": true,
-   "count": 108,
-   "updated": "2026-12-23T19:22:28.827Z"
+   "count": 107,
+   "updated": "2026-12-23T23:47:39.763Z"
   },
   "cheapshark": {
    "ok": true,
-   "count": 275,
-   "updated": "2026-12-23T19:22:28.827Z"
+   "count": 274,
+   "updated": "2026-12-23T23:47:39.763Z"
   }
  },
  "deals": [
@@ -217,25 +217,6 @@
    "thumb": "https://www.gamerpower.com/offers/1/626ffdf25e02f.jpg",
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2027-01-05T23:59:59.000Z",
-   "firstSeen": "2026-12-22",
-   "tracked": 1,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
-   "id": "gp-3878",
-   "source": "gamerpower",
-   "title": "TTPK",
-   "store": "Stove",
-   "category": "Free games",
-   "price": 0,
-   "was": 2.99,
-   "off": 100,
-   "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
-   "thumb": "https://www.gamerpower.com/offers/1/6b1a0b99b867e.jpg",
-   "note": "PC",
-   "ends": "2026-12-23T23:59:00.000Z",
    "firstSeen": "2026-12-22",
    "tracked": 1,
    "lowest": true,
@@ -2731,6 +2712,27 @@
    "droppedFrom": null
   },
   {
+   "id": "cs-171870",
+   "source": "cheapshark",
+   "title": "West of Loathing",
+   "store": "Steam",
+   "category": "PC games",
+   "price": 3.4,
+   "was": 10.99,
+   "off": 69,
+   "url": "https://store.steampowered.com/app/597220/",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597220/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597220/capsule_231x87.jpg?t=1671704325",
+   "appId": "597220",
+   "rating": 98,
+   "ratings": 8733,
+   "direct": true,
+   "firstSeen": "2026-12-22",
+   "tracked": 1,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
    "id": "cs-250606",
    "source": "cheapshark",
    "title": "The Case of the Golden Idol",
@@ -4211,27 +4213,6 @@
    "ratings": 67248,
    "firstSeen": "2026-12-23",
    "tracked": 0,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
-   "id": "cs-171870",
-   "source": "cheapshark",
-   "title": "West of Loathing",
-   "store": "Steam",
-   "category": "PC games",
-   "price": 3.4,
-   "was": 10.99,
-   "off": 69,
-   "url": "https://store.steampowered.com/app/597220/",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597220/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597220/capsule_231x87.jpg?t=1671704325",
-   "appId": "597220",
-   "rating": 98,
-   "ratings": 8733,
-   "direct": true,
-   "firstSeen": "2026-12-22",
-   "tracked": 1,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6711,26 +6692,6 @@
    "droppedFrom": null
   },
   {
-   "id": "cs-227763",
-   "source": "cheapshark",
-   "title": "F.I.S.H.",
-   "store": "Epic Games Store",
-   "category": "PC games",
-   "price": 9.99,
-   "was": 99.99,
-   "off": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=6FgBtLeVAhfRHQicVsUlIBV2YA4PmAQMbgcTakTWz3k%3D",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1572270/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4312850/debd684f836f828c88ac9b9997cc619a16350181/capsule_231x87.jpg?t=1796970338",
-   "appId": "1572270",
-   "rating": 95,
-   "ratings": 973,
-   "firstSeen": "2026-12-23",
-   "tracked": 0,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
    "id": "cs-316141",
    "source": "cheapshark",
    "title": "Legacy of Kain: Defiance Remastered",
@@ -7735,7 +7696,7 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2164310/0dfb184a1da5585b6e1726ac08c044e11e2acba5/capsule_231x87.jpg?t=1786048158",
    "appId": "2164310",
    "rating": 97,
-   "ratings": 212,
+   "ratings": 213,
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 1,
