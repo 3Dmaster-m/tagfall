@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-25T02:40:19.567Z",
+ "updated": "2026-12-25T09:34:48.063Z",
  "sources": {
   "gamerpower": {
    "ok": true,
    "count": 107,
-   "updated": "2026-12-25T02:40:19.567Z"
+   "updated": "2026-12-25T09:34:48.063Z"
   },
   "cheapshark": {
    "ok": true,
-   "count": 275,
-   "updated": "2026-12-25T02:40:19.567Z"
+   "count": 274,
+   "updated": "2026-12-25T09:34:48.063Z"
   }
  },
  "deals": [
@@ -2712,6 +2712,27 @@
    "droppedFrom": null
   },
   {
+   "id": "cs-171870",
+   "source": "cheapshark",
+   "title": "West of Loathing",
+   "store": "Steam",
+   "category": "PC games",
+   "price": 3.4,
+   "was": 10.99,
+   "off": 69,
+   "url": "https://store.steampowered.com/app/597220/",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597220/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597220/capsule_231x87.jpg?t=1671704325",
+   "appId": "597220",
+   "rating": 98,
+   "ratings": 8735,
+   "direct": true,
+   "firstSeen": "2026-12-22",
+   "tracked": 3,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
    "id": "cs-250606",
    "source": "cheapshark",
    "title": "The Case of the Golden Idol",
@@ -4191,27 +4212,6 @@
    "ratings": 67248,
    "firstSeen": "2026-12-23",
    "tracked": 2,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
-   "id": "cs-171870",
-   "source": "cheapshark",
-   "title": "West of Loathing",
-   "store": "Steam",
-   "category": "PC games",
-   "price": 3.4,
-   "was": 10.99,
-   "off": 69,
-   "url": "https://store.steampowered.com/app/597220/",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597220/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597220/capsule_231x87.jpg?t=1671704325",
-   "appId": "597220",
-   "rating": 98,
-   "ratings": 8735,
-   "direct": true,
-   "firstSeen": "2026-12-22",
-   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6707,26 +6707,6 @@
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 3,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
-   "id": "cs-227763",
-   "source": "cheapshark",
-   "title": "F.I.S.H.",
-   "store": "Epic Games Store",
-   "category": "PC games",
-   "price": 9.99,
-   "was": 99.99,
-   "off": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=6FgBtLeVAhfRHQicVsUlIBV2YA4PmAQMbgcTakTWz3k%3D",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1572270/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4312850/debd684f836f828c88ac9b9997cc619a16350181/capsule_231x87.jpg?t=1796970338",
-   "appId": "1572270",
-   "rating": 95,
-   "ratings": 981,
-   "firstSeen": "2026-12-23",
-   "tracked": 2,
    "lowest": true,
    "droppedFrom": null
   },
