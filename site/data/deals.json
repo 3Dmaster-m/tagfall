@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T19:11:41.318Z",
+ "updated": "2026-12-26T22:52:00.905Z",
  "sources": {
   "gamerpower": {
    "ok": true,
    "count": 124,
-   "updated": "2026-12-26T19:11:41.318Z"
+   "updated": "2026-12-26T22:52:00.905Z"
   },
   "cheapshark": {
    "ok": true,
-   "count": 276,
-   "updated": "2026-12-26T19:11:41.318Z"
+   "count": 275,
+   "updated": "2026-12-26T22:52:00.905Z"
   }
  },
  "deals": [
@@ -3035,6 +3035,27 @@
    "droppedFrom": null
   },
   {
+   "id": "cs-171870",
+   "source": "cheapshark",
+   "title": "West of Loathing",
+   "store": "Steam",
+   "category": "PC games",
+   "price": 3.4,
+   "was": 10.99,
+   "off": 69,
+   "url": "https://store.steampowered.com/app/597220/",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597220/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597220/capsule_231x87.jpg?t=1671704325",
+   "appId": "597220",
+   "rating": 98,
+   "ratings": 8737,
+   "direct": true,
+   "firstSeen": "2026-12-22",
+   "tracked": 4,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
    "id": "cs-250606",
    "source": "cheapshark",
    "title": "The Case of the Golden Idol",
@@ -4498,27 +4519,6 @@
    "droppedFrom": null
   },
   {
-   "id": "cs-171870",
-   "source": "cheapshark",
-   "title": "West of Loathing",
-   "store": "Steam",
-   "category": "PC games",
-   "price": 3.4,
-   "was": 10.99,
-   "off": 69,
-   "url": "https://store.steampowered.com/app/597220/",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597220/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597220/capsule_231x87.jpg?t=1671704325",
-   "appId": "597220",
-   "rating": 98,
-   "ratings": 8737,
-   "direct": true,
-   "firstSeen": "2026-12-22",
-   "tracked": 4,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
    "id": "cs-256266",
    "source": "cheapshark",
    "title": "A Space for the Unbound",
@@ -5814,27 +5814,6 @@
    "droppedFrom": null
   },
   {
-   "id": "cs-101751",
-   "source": "cheapshark",
-   "title": "Flashback",
-   "store": "Steam",
-   "category": "PC games",
-   "price": 2.49,
-   "was": 9.99,
-   "off": 75,
-   "url": "https://store.steampowered.com/app/245730/",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/245730/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2252960/capsule_231x87.jpg?t=1771997806",
-   "appId": "245730",
-   "rating": 79,
-   "ratings": 505,
-   "direct": true,
-   "firstSeen": "2026-12-22",
-   "tracked": 4,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
    "id": "cs-153195",
    "source": "cheapshark",
    "title": "Tom Clancy's Ghost Recon Wildlands",
@@ -6191,6 +6170,27 @@
    "droppedFrom": null
   },
   {
+   "id": "cs-310109",
+   "source": "cheapshark",
+   "title": "Tom Clancys Splinter Cell Pandora Tomorrow",
+   "store": "Steam",
+   "category": "PC games",
+   "price": 2.49,
+   "was": 9.99,
+   "off": 75,
+   "url": "https://store.steampowered.com/app/3929740/",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3929740/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3929740/97d34cff0fd95c6cd325b1e0b8cfa54a0262c23a/capsule_231x87.jpg?t=1764699227",
+   "appId": "3929740",
+   "rating": 75,
+   "ratings": 683,
+   "direct": true,
+   "firstSeen": "2026-12-22",
+   "tracked": 4,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
    "id": "cs-202110",
    "source": "cheapshark",
    "title": "Smile For Me",
@@ -6377,7 +6377,7 @@
    "title": "Town to City",
    "store": "GameBillet",
    "category": "PC games",
-   "price": 16.66,
+   "price": 16.56,
    "was": 29.99,
    "off": 44,
    "url": "https://www.cheapshark.com/redirect?dealID=gi6wl5KXRIERzQKOjPQhrGKwPQFhrQugXY7p%2FNVf2Vk%3D",
@@ -7030,26 +7030,6 @@
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 4,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
-   "id": "cs-227763",
-   "source": "cheapshark",
-   "title": "F.I.S.H.",
-   "store": "Epic Games Store",
-   "category": "PC games",
-   "price": 9.99,
-   "was": 99.99,
-   "off": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=6FgBtLeVAhfRHQicVsUlIBV2YA4PmAQMbgcTakTWz3k%3D",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1572270/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4312850/debd684f836f828c88ac9b9997cc619a16350181/capsule_231x87.jpg?t=1796970338",
-   "appId": "1572270",
-   "rating": 95,
-   "ratings": 988,
-   "firstSeen": "2026-12-23",
-   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
