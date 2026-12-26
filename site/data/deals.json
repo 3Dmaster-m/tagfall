@@ -1,18 +1,37 @@
 {
- "updated": "2026-12-26T01:51:49.280Z",
+ "updated": "2026-12-26T07:56:14.736Z",
  "sources": {
   "gamerpower": {
    "ok": true,
-   "count": 123,
-   "updated": "2026-12-26T01:51:49.280Z"
+   "count": 124,
+   "updated": "2026-12-26T07:56:14.736Z"
   },
   "cheapshark": {
    "ok": true,
    "count": 274,
-   "updated": "2026-12-26T01:51:49.280Z"
+   "updated": "2026-12-26T07:56:14.736Z"
   }
  },
  "deals": [
+  {
+   "id": "gp-3555",
+   "source": "gamerpower",
+   "title": "Together After Dark",
+   "store": "Epic Games Store",
+   "category": "Free games",
+   "price": 0,
+   "was": 2.99,
+   "off": 100,
+   "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+   "thumb": "https://www.gamerpower.com/offers/1/69cafab460c8e.jpg",
+   "note": "PC, Epic Games Store",
+   "ends": "2027-01-02T23:59:00.000Z",
+   "firstSeen": "2026-12-26",
+   "tracked": 0,
+   "lowest": true,
+   "droppedFrom": null
+  },
   {
    "id": "gp-3916",
    "source": "gamerpower",
@@ -2988,6 +3007,27 @@
    "appId": "1361320",
    "rating": 98,
    "ratings": 9177,
+   "direct": true,
+   "firstSeen": "2026-12-22",
+   "tracked": 4,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
+   "id": "cs-102610",
+   "source": "cheapshark",
+   "title": "One Finger Death Punch",
+   "store": "Steam",
+   "category": "PC games",
+   "price": 1.24,
+   "was": 4.99,
+   "off": 75,
+   "url": "https://store.steampowered.com/app/264200/",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/264200/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264200/capsule_231x87.jpg?t=1669226772",
+   "appId": "264200",
+   "rating": 98,
+   "ratings": 9129,
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 4,
@@ -6990,26 +7030,6 @@
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 4,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
-   "id": "cs-227763",
-   "source": "cheapshark",
-   "title": "F.I.S.H.",
-   "store": "Epic Games Store",
-   "category": "PC games",
-   "price": 9.99,
-   "was": 99.99,
-   "off": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=6FgBtLeVAhfRHQicVsUlIBV2YA4PmAQMbgcTakTWz3k%3D",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1572270/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4312850/debd684f836f828c88ac9b9997cc619a16350181/capsule_231x87.jpg?t=1796970338",
-   "appId": "1572270",
-   "rating": 95,
-   "ratings": 986,
-   "firstSeen": "2026-12-23",
-   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
