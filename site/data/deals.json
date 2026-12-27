@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-27T08:43:38.456Z",
+ "updated": "2026-12-27T15:44:47.927Z",
  "sources": {
   "gamerpower": {
    "ok": true,
    "count": 124,
-   "updated": "2026-12-27T08:43:38.456Z"
+   "updated": "2026-12-27T15:44:47.927Z"
   },
   "cheapshark": {
    "ok": true,
-   "count": 276,
-   "updated": "2026-12-27T08:43:38.456Z"
+   "count": 274,
+   "updated": "2026-12-27T15:44:47.927Z"
   }
  },
  "deals": [
@@ -2473,27 +2473,6 @@
    "droppedFrom": null
   },
   {
-   "id": "cs-259437",
-   "source": "cheapshark",
-   "title": "Moonleap",
-   "store": "Steam",
-   "category": "PC games",
-   "price": 2.24,
-   "was": 8.99,
-   "off": 75,
-   "url": "https://store.steampowered.com/app/2166050/",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2166050/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2166050/capsule_231x87.jpg?t=1715915858",
-   "appId": "2166050",
-   "rating": 99,
-   "ratings": 1420,
-   "direct": true,
-   "firstSeen": "2026-12-22",
-   "tracked": 5,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
    "id": "cs-286397",
    "source": "cheapshark",
    "title": "A Tower Full of Cats",
@@ -3028,6 +3007,27 @@
    "appId": "264200",
    "rating": 98,
    "ratings": 9129,
+   "direct": true,
+   "firstSeen": "2026-12-22",
+   "tracked": 5,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
+   "id": "cs-171870",
+   "source": "cheapshark",
+   "title": "West of Loathing",
+   "store": "Steam",
+   "category": "PC games",
+   "price": 3.4,
+   "was": 10.99,
+   "off": 69,
+   "url": "https://store.steampowered.com/app/597220/",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597220/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597220/capsule_231x87.jpg?t=1671704325",
+   "appId": "597220",
+   "rating": 98,
+   "ratings": 8737,
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 5,
@@ -3858,7 +3858,7 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/397350/capsule_231x87.jpg?t=1579791554",
    "appId": "397350",
    "rating": 96,
-   "ratings": 1667,
+   "ratings": 1668,
    "direct": true,
    "firstSeen": "2026-12-25",
    "tracked": 2,
@@ -4495,27 +4495,6 @@
    "ratings": 67248,
    "firstSeen": "2026-12-23",
    "tracked": 4,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
-   "id": "cs-171870",
-   "source": "cheapshark",
-   "title": "West of Loathing",
-   "store": "Steam",
-   "category": "PC games",
-   "price": 3.4,
-   "was": 10.99,
-   "off": 69,
-   "url": "https://store.steampowered.com/app/597220/",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597220/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/597220/capsule_231x87.jpg?t=1671704325",
-   "appId": "597220",
-   "rating": 98,
-   "ratings": 8737,
-   "direct": true,
-   "firstSeen": "2026-12-22",
-   "tracked": 5,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6142,7 +6121,7 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/965310/capsule_231x87.jpg?t=1680007478",
    "appId": "965310",
    "rating": 76,
-   "ratings": 750,
+   "ratings": 751,
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 5,
@@ -7032,26 +7011,6 @@
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 5,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
-   "id": "cs-227763",
-   "source": "cheapshark",
-   "title": "F.I.S.H.",
-   "store": "Epic Games Store",
-   "category": "PC games",
-   "price": 9.99,
-   "was": 99.99,
-   "off": 90,
-   "url": "https://www.cheapshark.com/redirect?dealID=6FgBtLeVAhfRHQicVsUlIBV2YA4PmAQMbgcTakTWz3k%3D",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1572270/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4312850/debd684f836f828c88ac9b9997cc619a16350181/capsule_231x87.jpg?t=1796970338",
-   "appId": "1572270",
-   "rating": 95,
-   "ratings": 992,
-   "firstSeen": "2026-12-23",
-   "tracked": 4,
    "lowest": true,
    "droppedFrom": null
   },
