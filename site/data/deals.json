@@ -1,18 +1,37 @@
 {
- "updated": "2026-12-27T20:12:17.001Z",
+ "updated": "2026-12-28T00:02:22.609Z",
  "sources": {
   "gamerpower": {
    "ok": true,
-   "count": 124,
-   "updated": "2026-12-27T20:12:17.001Z"
+   "count": 125,
+   "updated": "2026-12-28T00:02:22.609Z"
   },
   "cheapshark": {
    "ok": true,
    "count": 274,
-   "updated": "2026-12-27T20:12:17.001Z"
+   "updated": "2026-12-28T00:02:22.609Z"
   }
  },
  "deals": [
+  {
+   "id": "gp-3919",
+   "source": "gamerpower",
+   "title": "Two Skateboards Driving Simulator",
+   "store": "Epic Games Store",
+   "category": "Free games",
+   "price": 0,
+   "was": 1.79,
+   "off": 100,
+   "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
+   "thumb": "https://www.gamerpower.com/offers/1/6b319c067c7f12.jpg",
+   "note": "PC, Epic Games Store",
+   "ends": "2027-01-10T23:59:00.000Z",
+   "firstSeen": "2026-12-28",
+   "tracked": 0,
+   "lowest": true,
+   "droppedFrom": null
+  },
   {
    "id": "gp-3918",
    "source": "gamerpower",
@@ -28,7 +47,7 @@
    "note": "PC, Epic Games Store",
    "ends": "2026-12-28T23:59:00.000Z",
    "firstSeen": "2026-12-27",
-   "tracked": 0,
+   "tracked": 1,
    "lowest": true,
    "droppedFrom": null
   },
@@ -47,7 +66,7 @@
    "note": "PC, Epic Games Store",
    "ends": "2027-01-02T23:59:00.000Z",
    "firstSeen": "2026-12-26",
-   "tracked": 1,
+   "tracked": 2,
    "lowest": true,
    "droppedFrom": null
   },
@@ -66,7 +85,7 @@
    "note": "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S",
    "ends": "2027-01-08T23:59:00.000Z",
    "firstSeen": "2026-12-26",
-   "tracked": 1,
+   "tracked": 2,
    "lowest": true,
    "droppedFrom": null
   },
@@ -85,7 +104,7 @@
    "note": "PC, Epic Games Store",
    "ends": "2026-12-29T23:59:00.000Z",
    "firstSeen": "2026-12-26",
-   "tracked": 1,
+   "tracked": 2,
    "lowest": true,
    "droppedFrom": null
   },
@@ -104,7 +123,7 @@
    "note": "PC, GOG",
    "ends": "2026-12-28T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -123,7 +142,7 @@
    "note": "PC, Itch.io",
    "ends": "2027-01-01T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -142,7 +161,7 @@
    "note": "PC, Itch.io",
    "ends": "2027-01-05T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -161,7 +180,7 @@
    "note": "PC, Itch.io",
    "ends": "2027-01-05T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -180,7 +199,7 @@
    "note": "PC, DRM-Free",
    "ends": null,
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -199,7 +218,7 @@
    "note": "Epic Games Store, Android, iOS",
    "ends": "2026-12-31T23:59:00.000Z",
    "firstSeen": "2026-12-24",
-   "tracked": 3,
+   "tracked": 4,
    "lowest": true,
    "droppedFrom": null
   },
@@ -218,7 +237,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2026-12-31T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -237,7 +256,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2026-12-31T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -256,7 +275,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2027-01-01T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -275,7 +294,7 @@
    "note": "PC, Itch.io",
    "ends": "2027-01-05T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -294,7 +313,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2027-01-05T23:59:59.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -313,7 +332,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2027-01-01T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -332,7 +351,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2026-12-31T23:59:59.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -351,7 +370,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2027-01-01T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -370,7 +389,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2027-01-05T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -389,7 +408,7 @@
    "note": "PC, Steam",
    "ends": "2026-12-31T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -408,7 +427,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -425,9 +444,9 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
    "thumb": "https://www.gamerpower.com/offers/1/6b2963e6cb90f.jpg",
    "note": "PC, Steam",
-   "ends": "2026-12-27T23:59:00.000Z",
+   "ends": "2026-12-28T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -446,7 +465,7 @@
    "note": "PC, Steam",
    "ends": "2027-01-04T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -465,7 +484,7 @@
    "note": "PC, Steam",
    "ends": "2027-01-04T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -484,7 +503,7 @@
    "note": "PC, Epic Games Store",
    "ends": "2027-01-07T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -503,7 +522,7 @@
    "note": "PC, Epic Games Store",
    "ends": "2027-01-03T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -522,7 +541,7 @@
    "note": "PC, Epic Games Store",
    "ends": "2026-12-31T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -541,7 +560,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2027-01-05T23:59:59.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -560,7 +579,7 @@
    "note": "PC, Epic Games Store",
    "ends": "2027-01-09T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -579,7 +598,7 @@
    "note": "PC, Epic Games Store",
    "ends": "2027-01-09T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -598,7 +617,7 @@
    "note": "PC",
    "ends": "2027-01-11T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -617,7 +636,7 @@
    "note": "PC",
    "ends": "2026-12-31T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -636,7 +655,7 @@
    "note": "PC, Steam",
    "ends": "2026-12-29T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -655,7 +674,7 @@
    "note": "PC, Itch.io",
    "ends": "2026-12-31T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -674,7 +693,7 @@
    "note": "PC, DRM-Free",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -693,7 +712,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -712,7 +731,7 @@
    "note": "PC",
    "ends": "2026-12-31T23:59:59.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -731,7 +750,7 @@
    "note": "PC, DRM-Free",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -750,7 +769,7 @@
    "note": "PC, DRM-Free",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -769,7 +788,7 @@
    "note": "PC, DRM-Free",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -788,7 +807,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -807,7 +826,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -826,7 +845,7 @@
    "note": "PC, Playstation 5, Xbox Series X|S, Nintendo Switch",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -845,7 +864,7 @@
    "note": "PC, DRM-Free",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -864,7 +883,7 @@
    "note": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -883,7 +902,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -902,7 +921,7 @@
    "note": "PC, DRM-Free",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -921,7 +940,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -940,7 +959,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -959,7 +978,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -978,7 +997,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -997,7 +1016,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": "2027-01-01T23:59:00.000Z",
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1016,7 +1035,7 @@
    "note": "PC",
    "ends": "2028-01-01T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1035,7 +1054,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1054,7 +1073,7 @@
    "note": "PC, Playstation 5, Xbox Series X|S, Nintendo Switch",
    "ends": "2027-05-27T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1073,7 +1092,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1092,7 +1111,7 @@
    "note": "PC, Playstation 5, Android, iOS",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1111,7 +1130,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1130,7 +1149,7 @@
    "note": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1149,7 +1168,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1168,7 +1187,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1187,7 +1206,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1206,7 +1225,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1225,7 +1244,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1244,7 +1263,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1263,7 +1282,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1282,7 +1301,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1301,7 +1320,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1320,7 +1339,7 @@
    "note": "PC, Playstation 5, Xbox One",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1339,7 +1358,7 @@
    "note": "PC, Epic Games Store",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1358,7 +1377,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1377,7 +1396,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1396,7 +1415,7 @@
    "note": "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S, Nintendo Switch, Android, iOS",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1415,7 +1434,7 @@
    "note": "VR",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1434,7 +1453,7 @@
    "note": "PC, Steam",
    "ends": "2026-12-31T23:59:00.000Z",
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1453,7 +1472,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1472,7 +1491,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1491,7 +1510,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1510,7 +1529,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1529,7 +1548,7 @@
    "note": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1548,7 +1567,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1567,7 +1586,7 @@
    "note": "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1586,7 +1605,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1605,7 +1624,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1624,7 +1643,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1643,7 +1662,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1662,7 +1681,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1681,7 +1700,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1700,7 +1719,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1719,7 +1738,7 @@
    "note": "PC, Playstation 4, Xbox One",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1738,7 +1757,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1757,7 +1776,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1776,7 +1795,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1795,7 +1814,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1814,7 +1833,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1833,7 +1852,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1852,7 +1871,7 @@
    "note": "PC, Itch.io, DRM-Free",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1871,7 +1890,7 @@
    "note": "PC, Playstation 4, Xbox One, Nintendo Switch, Android, iOS",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1890,7 +1909,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1909,7 +1928,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1928,7 +1947,7 @@
    "note": "Android",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1947,7 +1966,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1966,7 +1985,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -1985,7 +2004,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2004,7 +2023,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2023,7 +2042,7 @@
    "note": "PC, Steam, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2042,7 +2061,7 @@
    "note": "PC, Playstation 4, Xbox One, Nintendo Switch, Android, iOS",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2061,7 +2080,7 @@
    "note": "PC, Playstation 4, Nintendo Switch, Xbox 360, Android, iOS",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2080,7 +2099,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2099,7 +2118,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2118,7 +2137,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2137,7 +2156,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2156,7 +2175,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2175,7 +2194,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2194,7 +2213,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2213,7 +2232,7 @@
    "note": "PC, Steam, Android, iOS",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2232,7 +2251,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2251,7 +2270,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2270,7 +2289,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2289,7 +2308,7 @@
    "note": "PC, Steam",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2308,7 +2327,7 @@
    "note": "PC, Playstation 4, Xbox One",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2327,7 +2346,7 @@
    "note": "PC, Playstation 4, Xbox One",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2346,7 +2365,7 @@
    "note": "PC, Playstation 4, Xbox One, Nintendo Switch",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2365,7 +2384,7 @@
    "note": "PC",
    "ends": null,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2386,7 +2405,7 @@
    "ratings": 12872,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2406,7 +2425,7 @@
    "rating": 99,
    "ratings": 3589,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2427,7 +2446,7 @@
    "ratings": 2429,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2447,7 +2466,7 @@
    "rating": 99,
    "ratings": 2113,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2468,7 +2487,7 @@
    "ratings": 1562,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2489,7 +2508,7 @@
    "ratings": 1363,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2510,7 +2529,7 @@
    "ratings": 1220,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2531,7 +2550,7 @@
    "ratings": 670,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2552,7 +2571,7 @@
    "ratings": 540,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2573,7 +2592,7 @@
    "ratings": 536,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2594,7 +2613,7 @@
    "ratings": 514,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2615,7 +2634,7 @@
    "ratings": 400061,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2636,7 +2655,7 @@
    "ratings": 175952,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2657,7 +2676,7 @@
    "ratings": 144074,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2678,7 +2697,7 @@
    "ratings": 85945,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2698,7 +2717,7 @@
    "rating": 98,
    "ratings": 85841,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2719,7 +2738,7 @@
    "ratings": 66620,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2740,7 +2759,7 @@
    "ratings": 62251,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2761,7 +2780,7 @@
    "ratings": 45927,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2782,7 +2801,7 @@
    "ratings": 41533,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2803,7 +2822,7 @@
    "ratings": 33612,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2824,7 +2843,7 @@
    "ratings": 29458,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2845,7 +2864,7 @@
    "ratings": 16381,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2865,7 +2884,7 @@
    "rating": 98,
    "ratings": 16142,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2885,7 +2904,7 @@
    "rating": 98,
    "ratings": 13876,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2905,7 +2924,7 @@
    "rating": 98,
    "ratings": 12871,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -2925,7 +2944,7 @@
    "rating": 98,
    "ratings": 12219,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -2946,7 +2965,7 @@
    "ratings": 10493,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2967,7 +2986,7 @@
    "ratings": 10488,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -2988,7 +3007,7 @@
    "ratings": 9177,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3009,7 +3028,7 @@
    "ratings": 9129,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3030,7 +3049,7 @@
    "ratings": 8737,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3050,7 +3069,7 @@
    "rating": 98,
    "ratings": 6692,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3070,7 +3089,7 @@
    "rating": 98,
    "ratings": 3056,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3091,7 +3110,7 @@
    "ratings": 2291,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3111,7 +3130,7 @@
    "rating": 98,
    "ratings": 1050,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3131,7 +3150,7 @@
    "rating": 97,
    "ratings": 164835,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3151,7 +3170,7 @@
    "rating": 97,
    "ratings": 80761,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3171,7 +3190,7 @@
    "rating": 97,
    "ratings": 55182,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3191,7 +3210,7 @@
    "rating": 97,
    "ratings": 44378,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3211,7 +3230,7 @@
    "rating": 97,
    "ratings": 44195,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3231,7 +3250,7 @@
    "rating": 97,
    "ratings": 15851,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3251,7 +3270,7 @@
    "rating": 97,
    "ratings": 10601,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3271,7 +3290,7 @@
    "rating": 97,
    "ratings": 10068,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3291,7 +3310,7 @@
    "rating": 97,
    "ratings": 6105,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3311,7 +3330,7 @@
    "rating": 97,
    "ratings": 4584,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3331,7 +3350,7 @@
    "rating": 97,
    "ratings": 4054,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3351,7 +3370,7 @@
    "rating": 97,
    "ratings": 2188,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3371,7 +3390,7 @@
    "rating": 97,
    "ratings": 2008,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3392,7 +3411,7 @@
    "ratings": 1965,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3412,7 +3431,7 @@
    "rating": 97,
    "ratings": 1428,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3432,7 +3451,7 @@
    "rating": 97,
    "ratings": 1276,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3453,7 +3472,7 @@
    "ratings": 739,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3474,7 +3493,7 @@
    "ratings": 191177,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3494,7 +3513,7 @@
    "rating": 96,
    "ratings": 85992,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3514,7 +3533,7 @@
    "rating": 96,
    "ratings": 75966,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3534,7 +3553,7 @@
    "rating": 96,
    "ratings": 62058,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3554,7 +3573,7 @@
    "rating": 96,
    "ratings": 59890,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3574,7 +3593,7 @@
    "rating": 96,
    "ratings": 59161,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3594,7 +3613,7 @@
    "rating": 96,
    "ratings": 52293,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3614,7 +3633,7 @@
    "rating": 96,
    "ratings": 45093,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3634,7 +3653,7 @@
    "rating": 96,
    "ratings": 34050,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3654,7 +3673,7 @@
    "rating": 96,
    "ratings": 33594,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3674,7 +3693,7 @@
    "rating": 96,
    "ratings": 32123,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3694,7 +3713,7 @@
    "rating": 96,
    "ratings": 27753,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3714,7 +3733,7 @@
    "rating": 96,
    "ratings": 12887,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3735,7 +3754,7 @@
    "ratings": 12289,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3756,7 +3775,7 @@
    "ratings": 8451,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3777,7 +3796,7 @@
    "ratings": 7853,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3798,7 +3817,7 @@
    "ratings": 5968,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3819,7 +3838,7 @@
    "ratings": 2717,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3840,7 +3859,7 @@
    "ratings": 1681,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -3861,7 +3880,7 @@
    "ratings": 1668,
    "direct": true,
    "firstSeen": "2026-12-25",
-   "tracked": 2,
+   "tracked": 3,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3882,7 +3901,7 @@
    "ratings": 1286,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3902,7 +3921,7 @@
    "rating": 98,
    "ratings": 2713,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3923,7 +3942,7 @@
    "ratings": 1616,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3944,7 +3963,7 @@
    "ratings": 1416,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3964,7 +3983,7 @@
    "rating": 98,
    "ratings": 759,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -3985,7 +4004,7 @@
    "ratings": 546652,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4006,7 +4025,7 @@
    "ratings": 189279,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4026,7 +4045,7 @@
    "rating": 97,
    "ratings": 173230,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4046,7 +4065,7 @@
    "rating": 97,
    "ratings": 46422,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4066,7 +4085,7 @@
    "rating": 97,
    "ratings": 40424,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4086,7 +4105,7 @@
    "rating": 97,
    "ratings": 38723,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4106,7 +4125,7 @@
    "rating": 97,
    "ratings": 31464,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4126,7 +4145,7 @@
    "rating": 97,
    "ratings": 26594,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4146,7 +4165,7 @@
    "rating": 97,
    "ratings": 25364,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -4167,7 +4186,7 @@
    "ratings": 14934,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4187,7 +4206,7 @@
    "rating": 97,
    "ratings": 9538,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4207,7 +4226,7 @@
    "rating": 97,
    "ratings": 6119,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4228,7 +4247,7 @@
    "ratings": 4306,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4249,7 +4268,7 @@
    "ratings": 3951,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4269,7 +4288,7 @@
    "rating": 97,
    "ratings": 2838,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4290,7 +4309,7 @@
    "ratings": 2629,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4310,7 +4329,7 @@
    "rating": 97,
    "ratings": 2509,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4330,7 +4349,7 @@
    "rating": 97,
    "ratings": 1277,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4351,7 +4370,7 @@
    "ratings": 1094,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4371,7 +4390,7 @@
    "rating": 97,
    "ratings": 849,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4392,7 +4411,7 @@
    "ratings": 843,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4412,7 +4431,7 @@
    "rating": 97,
    "ratings": 802,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4433,7 +4452,7 @@
    "ratings": 614,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4454,7 +4473,7 @@
    "ratings": 574,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4474,7 +4493,7 @@
    "rating": 96,
    "ratings": 172191,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4494,7 +4513,7 @@
    "rating": 96,
    "ratings": 67248,
    "firstSeen": "2026-12-23",
-   "tracked": 4,
+   "tracked": 5,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4514,7 +4533,7 @@
    "rating": 98,
    "ratings": 4539,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4534,7 +4553,7 @@
    "rating": 98,
    "ratings": 2475,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4555,7 +4574,7 @@
    "ratings": 1902,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4576,7 +4595,7 @@
    "ratings": 1774,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4597,7 +4616,7 @@
    "ratings": 1312,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4618,7 +4637,7 @@
    "ratings": 1304,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4638,7 +4657,7 @@
    "rating": 98,
    "ratings": 1239,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4659,7 +4678,7 @@
    "ratings": 972,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4680,7 +4699,7 @@
    "ratings": 707,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4701,7 +4720,7 @@
    "ratings": 562,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4722,7 +4741,7 @@
    "ratings": 608280,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4743,7 +4762,7 @@
    "ratings": 180068,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4764,7 +4783,7 @@
    "ratings": 27074,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4785,7 +4804,7 @@
    "ratings": 22939,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4805,7 +4824,7 @@
    "rating": 97,
    "ratings": 17173,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4826,7 +4845,7 @@
    "ratings": 12229,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4847,7 +4866,7 @@
    "ratings": 7340,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4868,7 +4887,7 @@
    "ratings": 6198,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4889,7 +4908,7 @@
    "ratings": 4396,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4910,7 +4929,7 @@
    "ratings": 3799,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4930,7 +4949,7 @@
    "rating": 97,
    "ratings": 3595,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4951,7 +4970,7 @@
    "ratings": 2652,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4972,7 +4991,7 @@
    "ratings": 2596,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -4993,7 +5012,7 @@
    "ratings": 7372,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5014,7 +5033,7 @@
    "ratings": 3784,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5035,7 +5054,7 @@
    "ratings": 1655,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5056,7 +5075,7 @@
    "ratings": 1494,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5077,7 +5096,7 @@
    "ratings": 963,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5098,7 +5117,7 @@
    "ratings": 60996,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5119,7 +5138,7 @@
    "ratings": 1537,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5140,7 +5159,7 @@
    "ratings": 1256,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5161,7 +5180,7 @@
    "ratings": 5539,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5182,7 +5201,7 @@
    "ratings": 2423,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5203,7 +5222,7 @@
    "ratings": 403,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5224,7 +5243,7 @@
    "ratings": 18945,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5245,7 +5264,7 @@
    "ratings": 9491,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5266,7 +5285,7 @@
    "ratings": 7950,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5287,7 +5306,7 @@
    "ratings": 1143,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5308,7 +5327,7 @@
    "ratings": 14833,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5329,7 +5348,7 @@
    "ratings": 3401,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5350,7 +5369,7 @@
    "ratings": 1112,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5370,7 +5389,7 @@
    "rating": 85,
    "ratings": 1070,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5391,7 +5410,7 @@
    "ratings": 245,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5412,7 +5431,7 @@
    "ratings": 37645,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5433,7 +5452,7 @@
    "ratings": 13281,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5454,7 +5473,7 @@
    "ratings": 3609,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5475,7 +5494,7 @@
    "ratings": 44588,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5496,7 +5515,7 @@
    "ratings": 17903,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5517,7 +5536,7 @@
    "ratings": 2104,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5538,7 +5557,7 @@
    "ratings": 845,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5559,7 +5578,7 @@
    "ratings": 8474,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5580,7 +5599,7 @@
    "ratings": 28915,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5601,7 +5620,7 @@
    "ratings": 25852,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5622,7 +5641,7 @@
    "ratings": 6811,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5643,7 +5662,7 @@
    "ratings": 1831,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5664,7 +5683,7 @@
    "ratings": 1459,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5685,7 +5704,7 @@
    "ratings": 71187,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5705,7 +5724,7 @@
    "rating": 80,
    "ratings": 1692,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5726,7 +5745,7 @@
    "ratings": 1399,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5747,7 +5766,7 @@
    "ratings": 1050,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5768,7 +5787,7 @@
    "ratings": 18959,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5789,7 +5808,7 @@
    "ratings": 1272,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5810,7 +5829,7 @@
    "ratings": 505,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5831,7 +5850,7 @@
    "ratings": 42310,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5852,7 +5871,7 @@
    "ratings": 12312,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5873,7 +5892,7 @@
    "ratings": 11137,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5894,7 +5913,7 @@
    "ratings": 10401,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5915,7 +5934,7 @@
    "ratings": 9487,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5936,7 +5955,7 @@
    "ratings": 1906,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5957,7 +5976,7 @@
    "ratings": 404,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5978,7 +5997,7 @@
    "ratings": 298,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -5999,7 +6018,7 @@
    "ratings": 27271,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6020,7 +6039,7 @@
    "ratings": 9693,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6041,7 +6060,7 @@
    "ratings": 20882,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6062,7 +6081,7 @@
    "ratings": 16573,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6083,7 +6102,7 @@
    "ratings": 5382,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6103,7 +6122,7 @@
    "rating": 76,
    "ratings": 4959,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6124,7 +6143,7 @@
    "ratings": 1301,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6145,7 +6164,7 @@
    "ratings": 751,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6166,7 +6185,7 @@
    "ratings": 26726,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6186,7 +6205,7 @@
    "rating": 98,
    "ratings": 1893,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6206,7 +6225,7 @@
    "rating": 97,
    "ratings": 2505,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6227,7 +6246,7 @@
    "ratings": 2034,
    "direct": true,
    "firstSeen": "2026-12-27",
-   "tracked": 0,
+   "tracked": 1,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6248,7 +6267,7 @@
    "ratings": 862,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6268,7 +6287,7 @@
    "rating": 97,
    "ratings": 18435,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -6288,7 +6307,7 @@
    "rating": 96,
    "ratings": 37592,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6308,7 +6327,7 @@
    "rating": 96,
    "ratings": 25218,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6328,7 +6347,7 @@
    "rating": 96,
    "ratings": 9311,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6348,7 +6367,7 @@
    "rating": 98,
    "ratings": 1939,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6368,7 +6387,7 @@
    "rating": 97,
    "ratings": 4631,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -6388,7 +6407,7 @@
    "rating": 97,
    "ratings": 1711,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -6408,7 +6427,7 @@
    "rating": 97,
    "ratings": 765,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6428,7 +6447,7 @@
    "rating": 96,
    "ratings": 61892,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -6448,7 +6467,7 @@
    "rating": 97,
    "ratings": 14426,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6469,7 +6488,7 @@
    "ratings": 11373,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6490,7 +6509,7 @@
    "ratings": 2102,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6511,7 +6530,7 @@
    "ratings": 1003,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6532,7 +6551,7 @@
    "ratings": 24631,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6553,7 +6572,7 @@
    "ratings": 18248,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6574,7 +6593,7 @@
    "ratings": 17936,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6595,7 +6614,7 @@
    "ratings": 6125,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6616,7 +6635,7 @@
    "ratings": 2668,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6637,7 +6656,7 @@
    "ratings": 2592,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6658,7 +6677,7 @@
    "ratings": 2131,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6679,7 +6698,7 @@
    "ratings": 2041,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6699,7 +6718,7 @@
    "rating": 96,
    "ratings": 1142,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6719,7 +6738,7 @@
    "rating": 95,
    "ratings": 40570,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6739,7 +6758,7 @@
    "rating": 95,
    "ratings": 39989,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6760,7 +6779,7 @@
    "ratings": 18081,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6780,7 +6799,7 @@
    "rating": 95,
    "ratings": 13880,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6801,7 +6820,7 @@
    "ratings": 7696,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6822,7 +6841,7 @@
    "ratings": 3385,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6843,7 +6862,7 @@
    "ratings": 2225,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6864,7 +6883,7 @@
    "ratings": 2092,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6885,7 +6904,7 @@
    "ratings": 2025,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6906,7 +6925,7 @@
    "ratings": 1919,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6927,7 +6946,7 @@
    "ratings": 1688,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6948,7 +6967,7 @@
    "ratings": 1615,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6969,7 +6988,7 @@
    "ratings": 1581,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -6989,7 +7008,7 @@
    "rating": 95,
    "ratings": 1511,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7010,7 +7029,7 @@
    "ratings": 1279,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7031,7 +7050,7 @@
    "ratings": 803,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7051,7 +7070,7 @@
    "rating": 97,
    "ratings": 903,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7071,7 +7090,7 @@
    "rating": 99,
    "ratings": 3520,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7091,7 +7110,7 @@
    "rating": 97,
    "ratings": 546,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7112,7 +7131,7 @@
    "ratings": 6069,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7133,7 +7152,7 @@
    "ratings": 1789,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7153,7 +7172,7 @@
    "rating": 96,
    "ratings": 1117,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7173,7 +7192,7 @@
    "rating": 97,
    "ratings": 155836,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7193,7 +7212,7 @@
    "rating": 96,
    "ratings": 27118,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7213,7 +7232,7 @@
    "rating": 95,
    "ratings": 12805,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7234,7 +7253,7 @@
    "ratings": 11311,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7255,7 +7274,7 @@
    "ratings": 10238,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7275,7 +7294,7 @@
    "rating": 95,
    "ratings": 3733,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7295,7 +7314,7 @@
    "rating": 95,
    "ratings": 1727,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7316,7 +7335,7 @@
    "ratings": 1666,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7337,7 +7356,7 @@
    "ratings": 309,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7358,7 +7377,7 @@
    "ratings": 326,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7379,7 +7398,7 @@
    "ratings": 250,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7400,7 +7419,7 @@
    "ratings": 248,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7420,7 +7439,7 @@
    "rating": 94,
    "ratings": 235982,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7440,7 +7459,7 @@
    "rating": 94,
    "ratings": 52721,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7461,7 +7480,7 @@
    "ratings": 24957,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7482,7 +7501,7 @@
    "ratings": 24442,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7503,7 +7522,7 @@
    "ratings": 19645,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7524,7 +7543,7 @@
    "ratings": 10383,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7545,7 +7564,7 @@
    "ratings": 9440,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7566,7 +7585,7 @@
    "ratings": 8594,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7587,7 +7606,7 @@
    "ratings": 5818,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7608,7 +7627,7 @@
    "ratings": 4448,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7629,7 +7648,7 @@
    "ratings": 2078,
    "direct": true,
    "firstSeen": "2026-12-26",
-   "tracked": 1,
+   "tracked": 2,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7650,7 +7669,7 @@
    "ratings": 946,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7670,7 +7689,7 @@
    "rating": 96,
    "ratings": 82645,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7691,7 +7710,7 @@
    "ratings": 1174,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7712,7 +7731,7 @@
    "ratings": 841,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7732,7 +7751,7 @@
    "rating": 96,
    "ratings": 789,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -7753,7 +7772,7 @@
    "ratings": 565,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7774,7 +7793,7 @@
    "ratings": 79124,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7795,7 +7814,7 @@
    "ratings": 7563,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": false,
    "droppedFrom": null
   },
@@ -7816,7 +7835,7 @@
    "ratings": 3927,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7837,7 +7856,7 @@
    "ratings": 2244,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7858,7 +7877,7 @@
    "ratings": 1510,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7878,7 +7897,7 @@
    "rating": 95,
    "ratings": 1500,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7898,7 +7917,7 @@
    "rating": 95,
    "ratings": 944,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7919,7 +7938,7 @@
    "ratings": 620,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7940,7 +7959,7 @@
    "ratings": 536,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7960,7 +7979,7 @@
    "rating": 99,
    "ratings": 242,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -7980,7 +7999,7 @@
    "rating": 97,
    "ratings": 487,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -8001,7 +8020,7 @@
    "ratings": 219,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   },
@@ -8022,7 +8041,7 @@
    "ratings": 213,
    "direct": true,
    "firstSeen": "2026-12-22",
-   "tracked": 5,
+   "tracked": 6,
    "lowest": true,
    "droppedFrom": null
   }
