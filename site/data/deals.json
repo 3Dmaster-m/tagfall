@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T17:37:32.831Z",
+ "updated": "2026-12-30T22:59:40.022Z",
  "sources": {
   "gamerpower": {
    "ok": true,
    "count": 121,
-   "updated": "2026-12-30T17:37:32.831Z"
+   "updated": "2026-12-30T22:59:40.022Z"
   },
   "cheapshark": {
    "ok": true,
-   "count": 279,
-   "updated": "2026-12-30T17:37:32.831Z"
+   "count": 280,
+   "updated": "2026-12-30T22:59:40.022Z"
   }
  },
  "deals": [
@@ -2978,6 +2978,27 @@
    "droppedFrom": null
   },
   {
+   "id": "cs-146431",
+   "source": "cheapshark",
+   "title": "Keep Talking and Nobody Explodes",
+   "store": "Steam",
+   "category": "PC games",
+   "price": 4.94,
+   "was": 14.99,
+   "off": 67,
+   "url": "https://store.steampowered.com/app/341800/",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/341800/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/341800/capsule_231x87.jpg?t=1797889593",
+   "appId": "341800",
+   "rating": 98,
+   "ratings": 8184,
+   "direct": true,
+   "firstSeen": "2026-12-22",
+   "tracked": 8,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
    "id": "cs-250606",
    "source": "cheapshark",
    "title": "The Case of the Golden Idol",
@@ -3707,20 +3728,21 @@
    "id": "cs-251015",
    "source": "cheapshark",
    "title": "Metal: Hellsinger",
-   "store": "WinGameStore",
+   "store": "Steam",
    "category": "PC games",
-   "price": 6.59,
+   "price": 8.99,
    "was": 29.99,
-   "off": 78,
-   "url": "https://www.cheapshark.com/redirect?dealID=eMv54%2FE5fL%2BZZN2OU371SCygwN%2Bm9WqcHYeqgYMmHvI%3D",
+   "off": 70,
+   "url": "https://store.steampowered.com/app/1061910/",
    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1061910/header.jpg",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1061910/capsule_231x87.jpg?t=1788334430",
    "appId": "1061910",
    "rating": 96,
    "ratings": 7854,
+   "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 8,
-   "lowest": true,
+   "lowest": false,
    "droppedFrom": null
   },
   {
@@ -3834,7 +3856,7 @@
    "title": "Denshattack!",
    "store": "GameBillet",
    "category": "PC games",
-   "price": 11.25,
+   "price": 11.28,
    "was": 19.99,
    "off": 43,
    "url": "https://www.cheapshark.com/redirect?dealID=IhTaY5xiTPqUrR0Je8LUG7KRLTdl7w%2BgSDF9JaQSGgU%3D",
@@ -3845,7 +3867,7 @@
    "ratings": 2725,
    "firstSeen": "2026-12-22",
    "tracked": 8,
-   "lowest": true,
+   "lowest": false,
    "droppedFrom": null
   },
   {
@@ -5297,27 +5319,6 @@
    "droppedFrom": null
   },
   {
-   "id": "cs-101751",
-   "source": "cheapshark",
-   "title": "Flashback",
-   "store": "Steam",
-   "category": "PC games",
-   "price": 2.49,
-   "was": 9.99,
-   "off": 75,
-   "url": "https://store.steampowered.com/app/245730/",
-   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/245730/header.jpg",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/961620/capsule_231x87.jpg?t=1683877151",
-   "appId": "245730",
-   "rating": 85,
-   "ratings": 454,
-   "direct": true,
-   "firstSeen": "2026-12-22",
-   "tracked": 8,
-   "lowest": true,
-   "droppedFrom": null
-  },
-  {
    "id": "cs-217516",
    "source": "cheapshark",
    "title": "Anno 1701: History Edition",
@@ -6086,6 +6087,27 @@
    "appId": "289650",
    "rating": 75,
    "ratings": 26746,
+   "direct": true,
+   "firstSeen": "2026-12-22",
+   "tracked": 8,
+   "lowest": true,
+   "droppedFrom": null
+  },
+  {
+   "id": "cs-310109",
+   "source": "cheapshark",
+   "title": "Tom Clancys Splinter Cell Pandora Tomorrow",
+   "store": "Steam",
+   "category": "PC games",
+   "price": 2.49,
+   "was": 9.99,
+   "off": 75,
+   "url": "https://store.steampowered.com/app/3929740/",
+   "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3929740/header.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3929740/97d34cff0fd95c6cd325b1e0b8cfa54a0262c23a/capsule_231x87.jpg?t=1764699227",
+   "appId": "3929740",
+   "rating": 75,
+   "ratings": 690,
    "direct": true,
    "firstSeen": "2026-12-22",
    "tracked": 8,
